@@ -1,0 +1,63 @@
+<!-- wp:template-part {"slug":"header","tagName":"header"} /-->
+
+<!-- wp:group {"tagName":"main","align":"full","style":{"spacing":{"margin":{"top":"0"},"padding":{"top":"var:preset|spacing|60","bottom":"var:preset|spacing|60"}}},"layout":{"type":"default"}} -->
+<main class="wp-block-group alignfull" style="margin-top:0;padding-top:var(--wp--preset--spacing--60);padding-bottom:var(--wp--preset--spacing--60)"><!-- wp:group {"align":"wide","style":{"spacing":{"margin":{"top":"0","bottom":"var:preset|spacing|50"}}},"layout":{"type":"constrained","contentSize":"720px"}} -->
+<div class="wp-block-group alignwide" style="margin-top:0;margin-bottom:var(--wp--preset--spacing--50)"><!-- wp:query-title {"type":"search","fontSize":"xx-large","style":{"typography":{"textAlign":"center"}}} /-->
+
+<!-- wp:paragraph {"textColor":"muted","className":"has-muted-color has-text-color","fontSize":"small","style":{"typography":{"lineHeight":"1.7","textAlign":"center"}}} -->
+<p class="has-text-align-center has-muted-color has-text-color has-small-font-size" style="line-height:1.7">Browse through the results below, or try refining your search terms.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:search {"label":"Search","showLabel":false,"placeholder":"Search again…","width":100,"widthUnit":"%","buttonText":"Search","buttonPosition":"button-inside","buttonUseIcon":true,"style":{"spacing":{"margin":{"top":"var:preset|spacing|40"}}}} /--></div>
+<!-- /wp:group -->
+
+<!-- wp:separator {"opacity":"css","className":"alignwide has-text-color has-border-color has-border-background-color has-background"} -->
+<hr class="wp-block-separator has-css-opacity alignwide has-text-color has-border-color has-border-background-color has-background"/>
+<!-- /wp:separator -->
+
+<!-- wp:group {"align":"wide","style":{"spacing":{"margin":{"top":"var:preset|spacing|50"}}},"layout":{"type":"default"}} -->
+<div class="wp-block-group alignwide" style="margin-top:var(--wp--preset--spacing--50)"><!-- wp:query {"query":{"postType":"post","perPage":10,"search":""},"align":"wide","className":"is-style-loop-list"} -->
+<div class="wp-block-query alignwide is-style-loop-list"><!-- wp:post-template {"style":{"spacing":{"blockGap":"var:preset|spacing|10"}},"layout":{"type":"default"}} -->
+<!-- wp:group {"tagName":"article","style":{"spacing":{"padding":{"top":"var:preset|spacing|40","bottom":"var:preset|spacing|40"},"blockGap":"var:preset|spacing|20"}},"layout":{"type":"constrained"}} -->
+<article class="wp-block-group" style="padding-top:var(--wp--preset--spacing--40);padding-bottom:var(--wp--preset--spacing--40)"><!-- wp:group {"style":{"spacing":{"blockGap":"var:preset|spacing|10"}},"layout":{"type":"flex","flexWrap":"wrap","verticalAlignment":"center"}} -->
+<div class="wp-block-group"><!-- wp:post-date {"fontSize":"x-small","metadata":{"bindings":{"datetime":{"source":"core/post-data","args":{"field":"date"}}}}} /-->
+
+<!-- wp:paragraph {"textColor":"border","fontSize":"x-small"} -->
+<p class="has-border-color has-text-color has-x-small-font-size">/</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:post-terms {"term":"category","fontSize":"x-small"} /--></div>
+<!-- /wp:group -->
+
+<!-- wp:post-title {"level":3,"isLink":true,"fontSize":"large"} /-->
+
+<!-- wp:post-excerpt {"excerptLength":28,"style":{"spacing":{"margin":{"top":"var:preset|spacing|10"}}}} /--></article>
+<!-- /wp:group -->
+<!-- /wp:post-template -->
+
+<!-- wp:no-results -->
+<!-- wp:group {"style":{"spacing":{"padding":{"top":"var:preset|spacing|60","bottom":"var:preset|spacing|60"}}},"layout":{"type":"constrained","contentSize":"520px"}} -->
+<div class="wp-block-group" style="padding-top:var(--wp--preset--spacing--60);padding-bottom:var(--wp--preset--spacing--60)">
+<!-- wp:heading {"textAlign":"center","level":2,"fontSize":"x-large"} -->
+<h2 class="wp-block-heading has-text-align-center has-x-large-font-size">Nothing found</h2>
+<!-- /wp:heading -->
+<!-- wp:paragraph {"align":"center","textColor":"muted","fontSize":"small"} -->
+<p class="has-text-align-center has-muted-color has-text-color has-small-font-size">No results matched your search. Try different keywords or browse the site using the navigation above.</p>
+<!-- /wp:paragraph -->
+<!-- wp:search {"label":"Search","showLabel":false,"placeholder":"Try a different search…","widthUnit":"%","width":100,"buttonText":"Search","buttonPosition":"button-inside","buttonUseIcon":true,"style":{"spacing":{"margin":{"top":"var:preset|spacing|40"}}}} /-->
+</div>
+<!-- /wp:group -->
+<!-- /wp:no-results -->
+
+<!-- wp:query-pagination {"align":"wide","style":{"spacing":{"margin":{"top":"var:preset|spacing|50"}}},"layout":{"type":"flex","justifyContent":"space-between"}} -->
+<!-- wp:query-pagination-previous /-->
+
+<!-- wp:query-pagination-numbers /-->
+
+<!-- wp:query-pagination-next /-->
+<!-- /wp:query-pagination --></div>
+<!-- /wp:query --></div>
+<!-- /wp:group --></main>
+<!-- /wp:group -->
+
+<!-- wp:template-part {"slug":"footer","tagName":"footer"} /-->
