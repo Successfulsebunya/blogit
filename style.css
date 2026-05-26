@@ -1,9 +1,9 @@
 /*
 Theme Name: BlogIt
-Theme URI: https://mosescursor.com/blogit/
+Theme URI: https://github.com/mosescursor/blogit
 Author: Moses Cursor
-Author URI: https://mosescursor.com
-Description: A modern distraction-free blogit statusck theme for writers.
+Author URI: https://github.com/mosescursor
+Description: A modern distraction-free block theme for writers.
 Version: 1.0.0
 Requires at least: 6.4
 Tested up to: 6.9
@@ -85,25 +85,24 @@ body,
    Link treatments
    ========================================================================== */
 
-/* Content-area links — warm underline on hover */
-.entry-content a,
-.wp-block-post-content a {
+/* Content-area links must be underlined for accessibility and Theme Review compliance. */
+.entry-content a:not(.wp-block-button__link),
+.wp-block-post-content a:not(.wp-block-button__link),
+.wp-block-comment-content a,
+.wp-block-post-excerpt a {
 	color: var(--wp--preset--color--amber);
-	text-decoration: none;
-	background-image: linear-gradient(
-		var(--wp--preset--color--amber),
-		var(--wp--preset--color--amber)
-	);
-	background-position: 0 100%;
-	background-repeat: no-repeat;
-	background-size: 0% 1px;
-	transition: background-size 0.35s ease, color 0.3s ease;
+	text-decoration-line: underline;
+	text-decoration-thickness: 0.08em;
+	text-underline-offset: 0.18em;
+	transition: color 0.3s ease, text-decoration-thickness 0.3s ease;
 }
 
-.entry-content a:hover,
-.wp-block-post-content a:hover {
+.entry-content a:not(.wp-block-button__link):hover,
+.wp-block-post-content a:not(.wp-block-button__link):hover,
+.wp-block-comment-content a:hover,
+.wp-block-post-excerpt a:hover {
 	color: var(--wp--preset--color--parchment);
-	background-size: 100% 1px;
+	text-decoration-thickness: 0.14em;
 }
 
 .entry-content a:focus-visible,
@@ -829,4 +828,44 @@ html.is-light-mode .wp-block-button.is-style-outline > .wp-block-button__link:ho
 	background: var(--wp--preset--color--blue);
 	border-color: var(--wp--preset--color--blue);
 	color: #FFFFFF;
+}
+
+/* BlogIt starter/demo pattern refinements. */
+.blogit-hero-split {
+	background: var(--wp--preset--color--canvas, #f8f5ef);
+	border-bottom: 1px solid var(--wp--preset--color--border, #d8d2c8);
+}
+
+.blogit-hero-image,
+.blogit-hero-image img {
+	height: 100%;
+	min-height: 520px;
+	object-fit: cover;
+}
+
+.blogit-kicker {
+	color: var(--wp--preset--color--accent, #284c7e);
+	font-weight: 700;
+	letter-spacing: 0.12em;
+	text-transform: uppercase;
+}
+
+.wp-block-post-content a,
+.entry-content a,
+.wp-block-comment-content a,
+.wp-block-query a,
+.widget_text a {
+	text-decoration: underline;
+	text-underline-offset: 0.18em;
+}
+
+.wp-block-button__link {
+	text-decoration: none;
+}
+
+@media (max-width: 781px) {
+	.blogit-hero-image,
+	.blogit-hero-image img {
+		min-height: 320px;
+	}
 }

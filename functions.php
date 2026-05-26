@@ -9,9 +9,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 	exit;
 }
 
-if ( file_exists( __DIR__ . '/fonts.php' ) ) {
-	require_once __DIR__ . '/fonts.php';
-}
+
 
 /**
  * Sets up theme defaults and registers support for WordPress features.
@@ -98,3 +96,5 @@ function blogit_register_block_styles() {
 	);
 }
 add_action( 'init', 'blogit_register_block_styles' );
+
+
