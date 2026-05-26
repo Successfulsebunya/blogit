@@ -49,10 +49,13 @@ Illustrations and placeholders are original AI-generated assets for demonstratio
 
 == Changelog ==
 
-= 1.1.0 =
-* Included fonts in the theme
-* Updated the footer credit wording so the theme points visitors to WordPress.
-* Refreshed the theme metadata and description in style.css and set the theme version to 1.1.0.
+== 1.1.0 ==
 
-= 1.0.0 =
-* Initial release of BlogIt.
+Updated the footer credit wording
+Added theme fonts
+Refreshed the theme metadata and description in style.css
+Set the version to 1.1.0
+
+== 1.0.0 ==
+
+Initial release of BlogIt
